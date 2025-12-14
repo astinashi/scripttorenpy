@@ -1,0 +1,5 @@
+{
+  "name": "RenPy Visual Architect",
+  "description": "一个可视化的 Ren'Py 剧本编辑器，用于创建、组织和导出视觉小说脚本。",
+  "requestFramePermissions": []
+}
